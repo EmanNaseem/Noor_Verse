@@ -1,6 +1,8 @@
 # Noor_Verse
 NoorVerse is a web-based educational portal designed to provide users with an elegant, structured, and interactive platform for spiritual learning and self-assessment. Built using a backend PHP architecture connected to a localized XAMPP server environment, the system bridges fundamental Islamic learning materials with automated session tracking, active metrics tracking, and a digital tally utility.
-🎨 Design & Aesthetic Theme
+
+🎨 Design & Aesthetic Theme:
+
 The application is designed around an inviting, clean, and professional color palette intended to provide a serene user experience:
 
 Primary Background: Baby Pink (#FFF0F5)
