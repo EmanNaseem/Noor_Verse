@@ -4,11 +4,15 @@ NoorVerse is a web-based educational portal designed to provide users with an el
 The application is designed around an inviting, clean, and professional color palette intended to provide a serene user experience:
 
 Primary Background: Baby Pink (#FFF0F5)
+
 Card & Form Accents: Deep Pink (#FFB6C1 / #FF69B4)
+
 Typography & Headers: Metallic Gold (#D4AF37 / #AA7C11)
+
 Containers: Pure White (#FFFFFF)
 
-🚀 Key Features
+🚀 Key Features:
+
 👤 User Portal
 Secure Authentication: User registration and login forms protected by PHP Prepared Statements and secure PASSWORD_BCRYPT encryption.
 Personalized Gateway: Contextualized greetings (Assalamu Alaikum, [Username]!) with an automated "Verse of the Day" script that displays random Qur'anic reminders upon refresh.
